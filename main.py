@@ -20,7 +20,6 @@ ENTRY = (
 MAX_CHARS = 160
 
 
-
 def validate(entry: str) -> None:
     """Fail loudly if the entry ever drifts from the spec."""
     if not entry or entry != entry.strip():
@@ -46,7 +45,6 @@ def validate(entry: str) -> None:
     ):
         if anchor not in entry:
             raise ValueError(f"entry is missing required anchor: {anchor}")
-
 
 
 def output_path() -> Path:
